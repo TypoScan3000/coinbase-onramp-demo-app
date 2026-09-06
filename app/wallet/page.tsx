@@ -51,7 +51,7 @@ export default function Home() {
               <b>app_id/app_id.json</b>, and add unique <b>user_id</b> for test
             </p>
             <p className="text-lg">
-              5. If want to integrate with offramp, ping us in discord, we will grant your account test permission.
+              5. If you want to integrate with offramp, ping us in discord, we will grant your account test permission.
             </p>
           </div>
         </div>

@@ -84,7 +84,7 @@ export default function SecureTokenBox({
     <h2>
       Generate a secure one time URL to launch an Onramp session. Provide a{" "}
       <b>destination wallet address</b> and a supporting{" "}
-      <b>blockhain network</b>.
+      <b>blockchain network</b>.
     </h2>
   );
 

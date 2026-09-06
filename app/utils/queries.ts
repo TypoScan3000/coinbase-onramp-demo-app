@@ -213,7 +213,7 @@ export async function getSellTransactionStatus(
 
     const transactionResponse: SellTransactionStatusResponse = await response.json();
     for (var transaction of transactionResponse.transactions) {
-      if ((transaction.status = 3)) return transaction;
+      if (transaction.status === 3) return transaction;
     }
     return undefined;
   } catch (error) {

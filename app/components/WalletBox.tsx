@@ -100,7 +100,7 @@ export default function WalletBox() {
                 MPC Wallet{" "}
               </Link>{" "}
             </b>
-            with a supporting blockhain network.
+            with a supporting blockchain network.
           </h2>
         </div>
         <div>
